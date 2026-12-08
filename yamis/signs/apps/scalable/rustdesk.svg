@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg3297"
+   height="64"
+   width="64"
+   version="1.0"
+   sodipodi:docname="rustdesk.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#9c4444"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="6.546875"
+     inkscape:cx="30.01432"
+     inkscape:cy="24.591885"
+     inkscape:window-width="1920"
+     inkscape:window-height="1042"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg3297" />
+  <metadata
+     id="metadata58">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs3299">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text {color:#d8dee9} .ColorScheme-Highlight {color:#3b4252}</style>
+    <linearGradient
+       id="a"
+       x1="0.14773831"
+       x2="0.84543866"
+       y1="0.85134232"
+       y2="0.15443686"
+       gradientTransform="matrix(26.301,0,0,26.331,90.673535,911.7572)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#004ba6"
+         id="stop4"
+         style="stop-color:#0071ff;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#00bfe1"
+         id="stop6"
+         style="stop-color:#00bfe1;stop-opacity:1;" />
+    </linearGradient>
+  </defs>
+  <path
+     fill="url(#a)"
+     d="m 48.063276,19.763308 -3.757293,3.733662 c -0.661009,0.592455 -0.980658,1.546295 -0.610139,2.35247 2.503124,5.236582 1.552944,11.479264 -2.553978,15.582985 -4.108683,4.102156 -10.35865,5.051262 -15.601468,2.549316 -0.772321,-0.34576 -1.678588,-0.05279 -2.273494,0.550207 l -3.818173,3.811998 c -0.448788,0.439546 -0.669701,1.059803 -0.598385,1.681801 0.07133,0.623776 0.427914,1.178047 0.963676,1.502868 8.99662,5.445076 20.550279,4.056934 27.997032,-3.363637 7.446738,-7.418794 8.866164,-18.95535 3.440707,-27.955155 -0.311377,-0.547286 -0.861056,-0.919106 -1.485536,-1.005959 -0.624461,-0.08851 -1.254167,0.119828 -1.702949,0.559444 z m -32.4936,-4.056916 c -7.4832732,7.391027 -8.9496611,18.929256 -3.553773,27.951742 0.311368,0.548993 0.859307,0.920795 1.483783,1.007719 0.624474,0.08798 1.254169,-0.119477 1.704697,-0.56131 l 3.736419,-3.711157 c 0.676658,-0.592455 1.006752,-1.556711 0.631023,-2.373338 -2.503121,-5.236547 -1.554692,-11.479106 2.553974,-15.582828 4.106928,-4.102085 10.358628,-5.051526 15.599711,-2.551356 0.76363,0.342258 1.65773,0.05807 2.254374,-0.527367 l 3.839042,-3.834504 c 0.448786,-0.437857 0.669703,-1.058114 0.598386,-1.681836 -0.073,-0.621999 -0.427915,-1.176235 -0.963676,-1.502886 C 34.441354,6.9410712 22.905089,8.3709862 15.48792,15.808923 Z"
+     id="path759"
+     inkscape:export-filename="../../Desktop/path9.png"
+     inkscape:export-xdpi="2599.3848"
+     inkscape:export-ydpi="2599.3848"
+     style="isolation:isolate;fill:#d8dee9;fill-opacity:1;stroke-width:1.73846"
+     sodipodi:nodetypes="ccccccccccccccccccccccccccc" />
+</svg>
