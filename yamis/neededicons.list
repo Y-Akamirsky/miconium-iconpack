@@ -14,7 +14,7 @@
 //  dev.duxlabs.files
 //  dev.duxlabs.shell
 //  dev.duxlabs.calendar
-  dux-software-depot
+//  dux-software-depot
 //  net.drawpile.drawpile
 //  umbrage
 //	ModemManager
@@ -74,25 +74,25 @@
 	
 - steam_icon_
 //	220 - hl2
-	4000 - gmod
-	72850 - tesv-skyrim
-	223710 - cry of fear
-	382560 - hot lava
-	548430 - deep rock galactic
-	774171 - muse dash
-	3241660 - repo
-	3527290 - peak
-	4704690 - mecca chameleon
-	570 - dota2
-	823130 - tabg
-	4068140 - gvalt
-  4963920 - porthole
-  4108000 - machine party
-  2835570 - buckshot roulette
-  1422450 - deadlock
-  4001890 - how to fish
-  1325860 - vtube studio
-  5167420 - mimic busters
+//	4000 - gmod
+//	72850 - tesv-skyrim
+//	223710 - cry of fear
+//	382560 - hot lava
+//	548430 - deep rock galactic
+//	774171 - muse dash
+//	3241660 - repo
+//	3527290 - peak
+//	4704690 - mecca chameleon
+//	570 - dota2
+//	823130 - tabg
+//	4068140 - gvalt
+//  4963920 - porthole
+//  4108000 - machine party
+//  2835570 - buckshot roulette
+//  1422450 - deadlock
+//  4001890 - how to fish
+//  1325860 - vtube studio
+//  5167420 - mimic busters
   
 [status]
 - scalable

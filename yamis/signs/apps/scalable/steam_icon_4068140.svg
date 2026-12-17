@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="64"
+   height="64"
+   version="1.1"
+   viewBox="0 0 16.933 16.933"
+   id="svg7"
+   sodipodi:docname="steam_icon_4068140.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#9c4444"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="8.7062522"
+     inkscape:cx="23.890877"
+     inkscape:cy="30.437896"
+     inkscape:window-width="1894"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg7"
+     showgrid="false" />
+  <defs
+     id="defs2">
+    <style
+       id="current-color-scheme"
+       type="text/css">.ColorScheme-Text {color:#d8dee9} .ColorScheme-Highlight {color:#3b4252}</style>
+  </defs>
+  <metadata
+     id="metadata2">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <path
+     id="rect1"
+     style="font-variation-settings:'opsz' 144, 'wght' 700;fill:#d8dee9;stroke-width:0.215344"
+     d="M 3.8143124,3.1497748 V 4.478851 h 1.3290762 v 1.3290762 1.3294968 1.3290762 1.329076 1.3294968 1.329076 H 3.8143124 v 1.329076 H 5.1433886 6.4724648 V 12.454149 11.125073 9.7955762 8.4665002 7.137424 5.8079272 4.478851 H 7.8019616 9.1310378 10.460115 V 3.1497748 H 9.1310378 7.8019616 6.4724648 5.1433886 Z m 3.9876492,2.6581524 v 1.3294968 1.3290762 1.329076 1.3294968 1.329076 1.329076 h 1.3290762 1.3290772 1.329497 V 12.454149 H 10.460115 9.1310378 V 11.125073 9.7955762 h 1.3290772 1.329497 V 8.4665002 H 10.460115 9.1310378 V 7.137424 h 1.3290772 1.329497 V 5.8079272 H 10.460115 9.1310378 Z M 11.789612,7.137424 v 1.3290762 h 1.329076 V 7.137424 Z m 0,2.6581522 v 1.3294968 1.329076 h 1.329076 V 11.125073 9.7955762 Z" />
+</svg>
